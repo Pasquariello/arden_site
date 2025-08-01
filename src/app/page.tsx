@@ -90,7 +90,7 @@ export default function Home() {
 <section id="custom-dev" className="bg-gray-100 py-10">
   <div className="container mx-auto px-6 text-center max-w-3xl">
     <p className="text-lg text-gray-700">
-      We specialize in custom software development — from high-performance websites and cross-platform mobile apps to robust APIs and backend systems. Whether you're launching an MVP, scaling a new product, or building out full-feature functionality, we provide end-to-end solutions tailored to your vision. Ideal for startups, founders, and fast-moving teams.
+      We specialize in custom software development — from high-performance websites and cross-platform mobile apps to robust APIs and backend systems. Whether you&apos;re launching an MVP, scaling a new product, or building out full-feature functionality, we provide end-to-end solutions tailored to your vision. Ideal for startups, founders, and fast-moving teams.
     </p>
   </div>
 </section>

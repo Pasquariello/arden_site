@@ -13,7 +13,7 @@ export default function GestureBlock({children, color = 'bg-purple-500'}: Gestur
 
     useEffect(() => {
     let remaining = 500; // 2 seconds total
-    let timeoutId: any;
+    let timeoutId: ReturnType<typeof setTimeout>;
 
     const tick = () => {
       if (remaining <= 0) {
